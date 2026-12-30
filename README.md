@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Rakibul Islam Rehan" width="100%" />
+  <img src="./banner.svg" alt="Rakibul Islam Rehan, Software Engineer and Competitive Programmer" width="100%" />
 </p>
 
 <p align="center">

@@ -1,85 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-
-  <!-- Accent Gradient -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Rakibul Islam Rehan, Software Engineer and Competitive Programmer</title>
+  <desc id="d">3 times ICPC Asia Regional Finalist, more than 2500 DSA problems solved. A small tree beside the name lights up in breadth-first order.</desc>
   <defs>
-    <linearGradient id="accent-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee" />
-      <stop offset="50%" stop-color="#818cf8" />
-      <stop offset="100%" stop-color="#c084fc" />
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset=".5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
     </linearGradient>
-
+    <linearGradient id="walk" gradientUnits="userSpaceOnUse" x1="840" y1="0" x2="1120" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset=".5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
     <style>
-      .font-base {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
-      }
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .name { font-size: 50px; font-weight: 800; fill: #fff; }
+      .role { font-size: 22px; fill: #9ba3af; letter-spacing: .4px; }
+      .pill { fill: #161b22; stroke: url(#accent); stroke-width: 1.5px; }
+      .stat { font-size: 19px; font-weight: 500; fill: #c9d1d9; }
+      .hi { font-weight: 700; fill: url(#accent); }
+      .edge { stroke: #30363d; stroke-width: 2; fill: none; }
+      .node { fill: #161b22; stroke: #30363d; stroke-width: 2; }
+      .num { font-size: 13px; font-weight: 600; fill: #c9d1d9; text-anchor: middle; }
+      .walk { stroke: url(#walk); stroke-width: 2.5; fill: none; stroke-dasharray: 1; }
+      .lit { fill: #1f2540; stroke: url(#walk); stroke-width: 2.5; }
 
-      .name-text {
-        font-size: 50px;
-        font-weight: 800;
-        fill: #ffffff;
+      /* Without motion, everything is simply visible. */
+      @media (prefers-reduced-motion: no-preference) {
+        .in { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
+        .d1 { animation-delay: .15s; }
+        .d2 { animation-delay: .3s; }
+        .walk, .lit { animation-duration: 9s; animation-timing-function: ease-in-out; animation-iteration-count: infinite; animation-fill-mode: both; }
       }
-
-      .role-text {
-        font-size: 22px;
-        font-weight: 400;
-        fill: #9ba3af;
-        letter-spacing: 0.4px;
-      }
-
-      .stats-container {
-        fill: #161b22;
-        stroke-width: 1.5px;
-      }
-
-      .stats-base-text {
-        font-size: 19px;
-        font-weight: 500;
-        fill: #c9d1d9;
-        dominant-baseline: middle;
-      }
-
-      .stats-highlight {
-        font-weight: 700;
-        fill: url(#accent-gradient);
-      }
-
-      .octo {
-        fill: #ffffff;
-        opacity: 0.035;
-      }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+      @keyframes n0{0%,4%{opacity:0}8%,84%{opacity:1}94%,100%{opacity:0}}
+      @keyframes n1{0%,13%{opacity:0}17%,84%{opacity:1}94%,100%{opacity:0}}
+      @keyframes n2{0%,22%{opacity:0}26%,84%{opacity:1}94%,100%{opacity:0}}
+      @keyframes n3{0%,31%{opacity:0}35%,84%{opacity:1}94%,100%{opacity:0}}
+      @keyframes n4{0%,40%{opacity:0}44%,84%{opacity:1}94%,100%{opacity:0}}
+      @keyframes n5{0%,49%{opacity:0}53%,84%{opacity:1}94%,100%{opacity:0}}
+      @keyframes n6{0%,58%{opacity:0}62%,84%{opacity:1}94%,100%{opacity:0}}
+      @keyframes e1{0%,8%{stroke-dashoffset:1;opacity:1}14%,84%{stroke-dashoffset:0;opacity:1}94%,100%{stroke-dashoffset:0;opacity:0}}
+      @keyframes e2{0%,17%{stroke-dashoffset:1;opacity:1}23%,84%{stroke-dashoffset:0;opacity:1}94%,100%{stroke-dashoffset:0;opacity:0}}
+      @keyframes e3{0%,26%{stroke-dashoffset:1;opacity:1}32%,84%{stroke-dashoffset:0;opacity:1}94%,100%{stroke-dashoffset:0;opacity:0}}
+      @keyframes e4{0%,35%{stroke-dashoffset:1;opacity:1}41%,84%{stroke-dashoffset:0;opacity:1}94%,100%{stroke-dashoffset:0;opacity:0}}
+      @keyframes e5{0%,44%{stroke-dashoffset:1;opacity:1}50%,84%{stroke-dashoffset:0;opacity:1}94%,100%{stroke-dashoffset:0;opacity:0}}
+      @keyframes e6{0%,53%{stroke-dashoffset:1;opacity:1}59%,84%{stroke-dashoffset:0;opacity:1}94%,100%{stroke-dashoffset:0;opacity:0}}
     </style>
   </defs>
 
-  <!-- Background -->
-  <rect width="1200" height="320" fill="#0d1117"/>
+  <rect width="1200" height="320" rx="16" fill="#0d1117"/>
 
-  <!-- Subtle Octocat pattern -->
-  <g transform="translate(760, -30) scale(1.75)">
-    <path class="octo" d="M160 128c0-17.6-14.4-32-32-32s-32 14.4-32 32c0 2.2 0.2 4.3 0.6 6.3l-27.5-18.4c-2.4-1.6-5.5-0.8-7.1 1.6l-16 24c-1.6 2.4-0.8 5.5 1.6 7.1l27.5 18.4c-0.2 1-0.3 2.1-0.3 3.1 0 17.6 14.4 32 32 32 8.8 0 16.8-3.6 22.6-9.4l23.6 23.6c2.4 2.4 6.3 2.4 8.7 0l24-24c2.4-2.4 2.4-6.3 0-8.7l-23.6-23.6c5.8-5.8 9.4-13.8 9.4-22.6zM128 144c-8.8 0-16-7.2-16-16s7.2-16 16-16 16 7.2 16 16-7.2 16-16 16z" />
+  <g>
+    <path class="edge" d="M980 62L900 138"/>
+    <path class="edge" d="M980 62L1060 138"/>
+    <path class="edge" d="M900 138L856 222"/>
+    <path class="edge" d="M900 138L944 222"/>
+    <path class="edge" d="M1060 138L1016 222"/>
+    <path class="edge" d="M1060 138L1104 222"/>
+    <path class="walk" pathLength="1" style="animation-name:e1" d="M980 62L900 138"/>
+    <path class="walk" pathLength="1" style="animation-name:e2" d="M980 62L1060 138"/>
+    <path class="walk" pathLength="1" style="animation-name:e3" d="M900 138L856 222"/>
+    <path class="walk" pathLength="1" style="animation-name:e4" d="M900 138L944 222"/>
+    <path class="walk" pathLength="1" style="animation-name:e5" d="M1060 138L1016 222"/>
+    <path class="walk" pathLength="1" style="animation-name:e6" d="M1060 138L1104 222"/>
+    <circle class="node" cx="980" cy="62" r="15"/><circle class="lit" style="animation-name:n0" cx="980" cy="62" r="15"/><text class="num" x="980" y="67">1</text>
+    <circle class="node" cx="900" cy="138" r="15"/><circle class="lit" style="animation-name:n1" cx="900" cy="138" r="15"/><text class="num" x="900" y="143">2</text>
+    <circle class="node" cx="1060" cy="138" r="15"/><circle class="lit" style="animation-name:n2" cx="1060" cy="138" r="15"/><text class="num" x="1060" y="143">3</text>
+    <circle class="node" cx="856" cy="222" r="15"/><circle class="lit" style="animation-name:n3" cx="856" cy="222" r="15"/><text class="num" x="856" y="227">4</text>
+    <circle class="node" cx="944" cy="222" r="15"/><circle class="lit" style="animation-name:n4" cx="944" cy="222" r="15"/><text class="num" x="944" y="227">5</text>
+    <circle class="node" cx="1016" cy="222" r="15"/><circle class="lit" style="animation-name:n5" cx="1016" cy="222" r="15"/><text class="num" x="1016" y="227">6</text>
+    <circle class="node" cx="1104" cy="222" r="15"/><circle class="lit" style="animation-name:n6" cx="1104" cy="222" r="15"/><text class="num" x="1104" y="227">7</text>
   </g>
 
-  <!-- Text Layout -->
-  <g transform="translate(100, 130)" class="font-base">
-
-    <text class="name-text" x="0" y="0">Hi — I'm Rakibul Islam Rehan</text>
-
-    <text class="role-text" x="2" y="42">
-      Software Engineer · Competitive Programmer
-    </text>
-
-    <!-- Stats pill -->
-    <g transform="translate(0, 95)">
-      <rect class="stats-container"
-            x="-18" y="-30"
-            width="700" height="62"
-            rx="31"
-            stroke="url(#accent-gradient)" />
-
-      <text class="stats-base-text" x="12" y="3">
-        <tspan class="stats-highlight">3×</tspan> ICPC Asia Regional Finalist
-        <tspan dx="30" fill="#6b7280">•</tspan>
-        <tspan dx="30" class="stats-highlight">2500+</tspan> DSA Problems Solved
-      </text>
-    </g>
+  <text class="name in" x="80" y="125">Hi, I'm Rakibul Islam Rehan</text>
+  <text class="role in d1" x="82" y="167">Software Engineer · Competitive Programmer</text>
+  <g class="in d2">
+    <rect class="pill" x="80" y="200" width="690" height="62" rx="31"/>
+    <text class="stat" x="110" y="237"><tspan class="hi">3×</tspan> ICPC Asia Regional Finalist<tspan dx="26" fill="#6b7280">•</tspan><tspan dx="26" class="hi">2500+</tspan> DSA Problems Solved</text>
   </g>
 </svg>
