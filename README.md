@@ -18,6 +18,17 @@
 - 🧠 Strong foundation in data structures and algorithms, with **2,500+** problems solved
 - 🛠️ Build full-stack web and mobile applications
 
+## Featured Projects
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **[PharmaHub API](https://github.com/Rehan28/pharmahub-api)** | Backend for an online pharmacy, in active development | TypeScript, Express |
+| **[CV Platform](https://github.com/Rehan28/CV-Platform)** | Lets recruiters build CV templates for candidates, in progress | React, Express, Sequelize |
+| **[BD Travel](https://github.com/Rehan28/BD-Travel)** | Travel booking app for hotels and flights | Flutter, Firebase |
+| **[Problem solving](https://github.com/Rehan28/CP-Solve---DSA/tree/master)** | My competitive programming solutions | C++ |
+
+**Live:** [PSTU Inventory](https://stock.pstu.ac.bd), a stock system with approvals, reports and a signed audit trail for Patuakhali Science & Technology University.
+
 ## Competitive Programming
 
 | Platform | Achievement |
